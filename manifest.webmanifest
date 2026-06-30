@@ -1,0 +1,14 @@
+{
+  "name": "ROAS Calculator — HARZCORP",
+  "short_name": "ROAS Calculator",
+  "description": "Hitung ROAS, ROI, CPA, profit & analisis target iklan.",
+  "lang": "id", "start_url": ".", "scope": ".",
+  "display": "standalone", "orientation": "portrait-primary",
+  "background_color": "#f4f4f1", "theme_color": "#16181d",
+  "categories": ["business","finance","productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
